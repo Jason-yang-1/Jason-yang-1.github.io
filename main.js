@@ -63,7 +63,7 @@
   }
   filters.forEach(button => button.addEventListener('click', () => filterPapers(button.dataset.scope)));
   $('.filters').hidden = false;
-  filterPapers('selected');
+  filterPapers('all');
 
   // WingBench A065, high load. Preserve missing observations as gaps.
   const dialog = $('#simulation');
