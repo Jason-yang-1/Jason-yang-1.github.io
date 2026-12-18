@@ -48,23 +48,6 @@
   window.addEventListener('load', highlight);
   highlight();
 
-  // The unfiltered bibliography is available without JavaScript.
-  const papers = all('.list__item');
-  const filters = all('[data-scope]');
-  function filterPapers(mode) {
-    let total = 0;
-    for (const paper of papers) {
-      paper.hidden = mode === 'selected' && paper.dataset.selected !== 'true';
-      if (!paper.hidden) total++;
-    }
-    filters.forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.scope === mode)));
-    $('#pub-count').textContent = 'Showing ' + total + ' of ' + papers.length + ' publications.';
-    highlight();
-  }
-  filters.forEach(button => button.addEventListener('click', () => filterPapers(button.dataset.scope)));
-  $('.filters').hidden = false;
-  filterPapers('all');
-
   // WingBench A065, high load. Preserve missing observations as gaps.
   const dialog = $('#simulation');
   if (typeof dialog.showModal !== 'function') return;

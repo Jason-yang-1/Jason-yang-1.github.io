@@ -27,7 +27,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{o
 .skip,.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip:focus{width:auto;height:auto;top:10px;left:20px;clip-path:none;padding:12px;background:#fff;z-index:10}
 .masthead{position:sticky;top:0;z-index:5;border-bottom:1px solid #e8ebf1;background:rgba(255,255,255,.95);backdrop-filter:blur(18px)}
-.masthead__inner-wrap,.brand,.visible-links,.cv,.author__urls,.author__urls a,.resources,.resources a,.eyebrow,.feature-line,.replay,.section-heading,.filters,.text-link,.footer,.back,.controls,.run span,.topline,.readout{display:flex;align-items:center}
+.masthead__inner-wrap,.brand,.visible-links,.cv,.author__urls,.author__urls a,.resources,.resources a,.eyebrow,.feature-line,.replay,.section-heading,.text-link,.footer,.back,.controls,.run span,.topline,.readout{display:flex;align-items:center}
 .masthead__inner-wrap{height:var(--header);gap:40px}
 .brand{margin-right:auto;gap:10px;color:#131d34;font-size:20px;font-weight:665;letter-spacing:-.045em}
 .brand img{width:43px}
@@ -82,14 +82,11 @@ h1{font-size:clamp(64px,6.3vw,86px);letter-spacing:-.049em;word-spacing:.045em;m
 .block{padding-bottom:64px}
 .section-heading{justify-content:space-between;padding-bottom:20px;border-bottom:1px solid #cfd6e2;align-items:flex-start;gap:14px}
 h2{font-size:44px;letter-spacing:-.045em}
-.filters{font-size:13px;font-weight:550;gap:4px;padding:4px;border-radius:10px;background:#f0f3f8}
-.filters button{padding:8px 14px;border-radius:7px;color:#536078}
-.filters button:hover{color:var(--blue)}
-.filters button[aria-pressed=true]{background:#fff;color:var(--blue);box-shadow:0 1px 5px #132b5c1a}
 .list__item{border-bottom:1px solid var(--line)}
 .archive__item{display:grid;grid-template-columns:18.5% 1fr;gap:24px;padding:27px 0;line-height:1.55}
 .outlet{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:550;color:var(--muted);padding-top:1px}
 .outlet span+span{font-size:15px;color:var(--blue);font-weight:610;letter-spacing:-.015em}
+.manuscript-status{width:fit-content;padding:3px 8px;border-radius:5px;color:#824c0a;background:#fff2da;line-height:1.45;font-weight:580;font-size:12px}
 .details{max-width:794px}
 .details h3{font-weight:600;line-height:1.48;font-size:18px;letter-spacing:-.023em;text-wrap:pretty}
 .details h3 .icon{height:17px;width:17px;color:var(--blue);margin:-.1em 0 0 .1em;stroke-width:2}

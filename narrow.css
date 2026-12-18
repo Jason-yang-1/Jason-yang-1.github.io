@@ -86,8 +86,6 @@
   .topics p{font-size:15px;margin-top:5px}
   .section-heading{align-items:center;gap:10px;padding-bottom:14px;flex-wrap:wrap}
   .section-heading h2{margin-top:6px;font-size:clamp(31px,7vw,38px)}
-  .filters{font-size:12px;padding:3px;gap:1px}
-  .filters button{padding:8px 9px}
   .archive__item{grid-template-columns:1fr;gap:8px;padding:22px 0}
   .outlet{flex-direction:row;align-items:baseline;gap:12px}
   .outlet span+span,.outlet{font-size:13px}
@@ -135,8 +133,7 @@
   *{transition:none!important}
 }
 @media print{
-  .masthead,.replay,.filters,.back,.wing-image,.page__footer,.profile::before{display:none!important}
-  .list__item[hidden]{display:list-item!important}
+  .masthead,.replay,.back,.wing-image,.page__footer,.profile::before{display:none!important}
   .wrap{width:100%}
   .person{padding:0 0 20px}
   .spotlight,.feature-text{min-height:0;padding:0;background:none}
